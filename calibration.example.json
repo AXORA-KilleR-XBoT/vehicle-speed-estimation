@@ -1,0 +1,19 @@
+{
+  "description": "Built-in example: 1920x1080 camera over a road with 5 lanes toward the camera (left) and 3 lanes going into a tunnel (right)",
+  "reference_size": [1920, 1080],
+  "lane_width_m": 3.75,
+  "visible_length_m": 70.0,
+  "corner_order": "far-left, far-right, near-right, near-left (as seen in the image)",
+  "zones": [
+    {
+      "name": "left",
+      "lanes": 5,
+      "corners": [[155, 415], [600, 395], [845, 1079], [0, 1079]]
+    },
+    {
+      "name": "right",
+      "lanes": 3,
+      "corners": [[845, 395], [1140, 395], [1220, 1079], [900, 1079]]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+build/
+dist/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large or private inputs and outputs: never commit these
+*.pt
+*.mp4
+*.avi
+*.mov
+*.mkv
+speed_log.csv
+runs/
+
+# ...but a small demo clip is fine inside assets/
+!assets/
+!assets/*.mp4

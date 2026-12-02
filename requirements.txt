@@ -1,0 +1,5 @@
+numpy>=1.23
+opencv-python>=4.5
+# Needs a recent release that includes YOLO26 (the default weights are yolo26m.pt).
+# If the weights are not recognised, run: pip install -U ultralytics
+ultralytics
